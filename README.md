@@ -1,4 +1,4 @@
- 
+
 <h1 align="center">María Paula Bacigaluppo</h1>
 
 <h3 align="center">Desarrolladora Web Full Stack</h3>
@@ -8,6 +8,12 @@
 </p>
 
 <p align="center">
+  <a href="https://mariapaulabacigaluppo.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio_Profesional-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://mariapaulabacigaluppo.netlify.app/cv-maria-paula-bacigaluppo.pdf">
+    <img src="https://img.shields.io/badge/Descargar_CV-4338CA?style=for-the-badge&logo=readthedocs&logoColor=white"/>
+  </a>
   <a href="https://www.linkedin.com/in/mariapaulabacigaluppo/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -20,13 +26,30 @@
 
 ## Sobre mí
 
-Soy desarrolladora web con formación en QA Testing, E-commerce y Product Management, orientada a la creación de soluciones digitales funcionales, escalables y centradas en la experiencia del usuario.
+Soy Desarrolladora Web Full Stack, con experiencia en la creación de sitios web, aplicaciones móviles, plataformas e-commerce y sistemas de gestión, complementada con formación en QA Testing y Product Management.
 
-Trabajo en proyectos de desarrollo frontend y backend, aplicaciones móviles, plataformas de comercio electrónico y sistemas de gestión personalizados.
+Trabajo en proyectos de desarrollo frontend y backend, integrando tecnología, calidad de software, experiencia de usuario y comprensión de las necesidades del negocio.
 
-Mi enfoque combina desarrollo de software, calidad, diseño funcional y comprensión de las necesidades del negocio.
+Durante 2025 y 2026 me desempeñé aproximadamente un año y medio en Firebots, realizando tareas vinculadas al control de calidad de software, pruebas funcionales, gestión de productos digitales y e-commerce.
+
+Mi perfil se complementa con 10 años de trayectoria en la administración pública municipal, dentro del área de Asuntos Legales, y formación universitaria en Derecho.
+
+Cuento con conocimientos jurídicos, administrativos y de políticas públicas, así como experiencia en análisis normativo, gestión de procedimientos, documentación y resolución de problemas.
+
+La combinación de tecnología, gestión y conocimientos jurídicos me permite abordar proyectos desde una perspectiva multidisciplinaria, orientada a comprender necesidades y desarrollar soluciones digitales funcionales.
+
+Me caracterizo por la responsabilidad, la autonomía, la adaptabilidad y el compromiso con el aprendizaje continuo.
 
 Actualmente estoy abierta a oportunidades laborales, colaboraciones y proyectos freelance.
+
+---
+
+## Portfolio profesional
+
+En mi portfolio presento proyectos reales y demostrativos, tecnologías, experiencia profesional, formación y servicios de desarrollo de software.
+
+- [Explorar mi portfolio profesional](https://mariapaulabacigaluppo.netlify.app/)
+- [Descargar mi CV en PDF](https://mariapaulabacigaluppo.netlify.app/cv-maria-paula-bacigaluppo.pdf)
 
 ---
 
@@ -66,6 +89,7 @@ Actualmente estoy abierta a oportunidades laborales, colaboraciones y proyectos 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
 ---
 
@@ -79,7 +103,32 @@ Actualmente estoy abierta a oportunidades laborales, colaboraciones y proyectos 
 - QA Testing y pruebas funcionales.
 - Detección, documentación y seguimiento de errores.
 - Product Management y gestión de requerimientos.
+- Análisis y optimización de procesos.
 - Desarrollo asistido por inteligencia artificial.
+
+---
+
+## Experiencia multidisciplinaria
+
+### Tecnología y productos digitales
+
+- Desarrollo de soluciones web y móviles.
+- Control de calidad de software.
+- Gestión de productos digitales y e-commerce.
+- Análisis de requerimientos funcionales.
+- Digitalización de procesos comerciales.
+
+### Gestión pública y conocimientos jurídicos
+
+- 10 años de trayectoria en la administración pública municipal.
+- Conocimientos de Derecho y políticas públicas.
+- Análisis e interpretación normativa.
+- Gestión de expedientes y procedimientos administrativos.
+- Redacción técnica y documentación institucional.
+- Coordinación con diferentes áreas de trabajo.
+- Análisis de procesos y resolución de problemas.
+
+Interés en proyectos de transformación digital, LegalTech, GovTech y soluciones tecnológicas aplicadas a la gestión empresarial e institucional.
 
 ---
 
@@ -87,7 +136,8 @@ Actualmente estoy abierta a oportunidades laborales, colaboraciones y proyectos 
 
 | Proyecto | Descripción | Estado |
 |---|---|---|
-| **VitalFood** | Plataforma e-commerce, sistema de gestión y aplicación móvil para pedidos de viandas. | En producción / evolución |
+| **VitalFood** | Plataforma e-commerce y aplicación móvil para pedidos de viandas. | En producción / evolución |
+| **VitalFood Backoffice** | Sistema de gestión comercial, recetas, planificación de menús, producción e inventario. | En producción / evolución |
 | **Turnos de Kinesiología** | Sistema de gestión de pacientes, turnos y agenda profesional. | En producción |
 | **R&S Estudio Jurídico** | Sitio web institucional para servicios jurídicos. | En producción |
 | **Doble Código** | Sitio corporativo de servicios digitales con proyectos demostrativos. | Demo |
@@ -106,6 +156,8 @@ Actualmente estoy abierta a oportunidades laborales, colaboraciones y proyectos 
 
 Algunos proyectos comerciales se mantienen en repositorios privados por razones de confidencialidad.
 
+Podés conocer más sobre cada proyecto, sus funcionalidades y capturas de pantalla en mi [portfolio profesional](https://mariapaulabacigaluppo.netlify.app/).
+
 ---
 
 ## Formación profesional
@@ -116,12 +168,24 @@ Algunos proyectos comerciales se mantienen en repositorios privados por razones 
 - QA Testing / Software Tester.
 - Product Manager.
 
-Formación universitaria complementaria en Derecho — Universidad de Concepción del Uruguay.
+**Universidad de Concepción del Uruguay (UCU)**
+
+- Formación universitaria en Derecho.
+- Carrera cursada en su totalidad, sin titulación.
+
+---
+
+## Idiomas
+
+- **Español:** nativo.
+- **Inglés:** preintermedio, en formación continua.
 
 ---
 
 ## Contacto
 
+- **Portfolio:** [Portfolio profesional](https://mariapaulabacigaluppo.netlify.app/)
+- **CV:** [Descargar currículum](https://mariapaulabacigaluppo.netlify.app/cv-maria-paula-bacigaluppo.pdf)
 - **LinkedIn:** [María Paula Bacigaluppo](https://www.linkedin.com/in/mariapaulabacigaluppo/)
 - **Email:** mpbacigaluppo1993@gmail.com
 - **Ubicación:** Gualeguaychú, Entre Ríos, Argentina.
@@ -130,5 +194,5 @@ Formación universitaria complementaria en Derecho — Universidad de Concepció
 ---
 
 <p align="center">
-  <strong>Tecnología, calidad y estrategia para crear soluciones digitales.</strong>
+  <strong>Tecnología, calidad, gestión y estrategia para crear soluciones digitales.</strong>
 </p>
